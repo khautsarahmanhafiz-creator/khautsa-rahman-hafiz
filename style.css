@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  background-color: #111;
+  color: white;
+}
+
+/* Header */
+.jumbotron {
+  background: linear-gradient(to right, #111, #2c2c2c);
+  padding: 60px;
+  text-align: center;
+}
+
+.jumbotron h1 {
+  margin: 0;
+  font-size: 42px;
+  color: #ff3c00;
+}
+
+.jumbotron p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+/* Navbar */
+nav {
+  background-color: #ff3c00;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: black;
+}
+
+/* Main Layout */
+main {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.content {
+  flex: 3;
+}
+
+aside {
+  flex: 1;
+}
+
+/* Card */
+.card {
+  background-color: #1f1f1f;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(255, 60, 0, 0.3);
+}
+
+/* Heading */
+h2,
+h3 {
+  color: #ff3c00;
+}
+
+/* Images */
+.main-image {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  object-fit: cover;
+}
+
+.profile img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+figure {
+  margin: 0;
+}
+
+/* Mekanik */
+.mekanik-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.mekanik-card {
+  background-color: #2c2c2c;
+  width: 220px;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.mekanik-card:hover {
+  transform: translateY(-5px);
+}
+
+.mekanik-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  margin-top: 10px;
+}
+
+th {
+  color: #ff3c00;
+  text-align: left;
+  padding-right: 10px;
+}
+
+td {
+  padding: 5px 0;
+}
+
+/* Footer */
+footer {
+  background-color: #ff3c00;
+  text-align: center;
+  padding: 20px;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .mekanik-container {
+    justify-content: center;
+  }
+}
